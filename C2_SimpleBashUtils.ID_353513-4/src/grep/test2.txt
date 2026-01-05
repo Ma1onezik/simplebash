@@ -1,0 +1,5 @@
+grape fruit
+melon green
+berry blue
+hello world
+test pattern
